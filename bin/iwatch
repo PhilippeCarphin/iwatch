@@ -63,7 +63,7 @@ main(){
             fi
         fi
     else
-        if (( $# < 2 )) ; then
+        if (( $# < 1 )) ; then
             echo "${0##*/}: ERROR: \`iwatch [options] FILE CMD\` or \`iwatch -t TMUX_ARG FILE\`" >&2
             return 1
         fi
